@@ -1,0 +1,439 @@
+in|ভিতরে|The book is in the bag.
+on|উপরে|The cup is on the table.
+at|নির্দিষ্ট সময়ে বা জায়গায়|I will come at 5 pm.
+under|নিচে|The cat is under the chair.
+between|দুইয়ের মাঝখানে|Sit between Rafi and Mitu.
+among|অনেকের মধ্যে|Share it among the children.
+over|উপর দিয়ে|A bird flew over the house.
+with|সাথে|Come with me.
+without|ছাড়া|Tea without sugar.
+since|কোনো সময় থেকে|I have been here since Monday.
+for|জন্য, ধরে|We waited for an hour.
+abide by|মেনে চলা|You must abide by the rules.
+abide with|কারও সাথে থাকা|She abides with her aunt.
+abound in|প্রচুর থাকা|The river abounds in fish.
+abound with|পরিপূর্ণ থাকা|The pond abounds with lotus.
+absent from|অনুপস্থিত|He was absent from class.
+absorbed in|মগ্ন|She is absorbed in her book.
+abstain from|বিরত থাকা|Abstain from smoking.
+access to|প্রবেশাধিকার|Students have access to the library.
+according to|অনুযায়ী|Work according to the plan.
+account for|কৈফিয়ত দেওয়া, কারণ হওয়া|He must account for the money.
+accuse of|অভিযুক্ত করা|He was accused of theft.
+accustomed to|অভ্যস্ত|I am accustomed to hard work.
+acquaint with|পরিচিত করানো|Acquaint yourself with the facts.
+acquit of|অব্যাহতি দেওয়া|The court acquitted him of the charge.
+adapt to|খাপ খাইয়ে নেওয়া|Adapt to the new system.
+addicted to|আসক্ত|He is addicted to gaming.
+adequate for|যথেষ্ট|The food is adequate for ten people.
+adhere to|দৃঢ়ভাবে মেনে চলা|Adhere to your principles.
+adjacent to|সংলগ্ন|The school is adjacent to the park.
+admit of|অবকাশ থাকা|The matter admits of no delay.
+admit to|স্বীকার করা|He admitted to the mistake.
+admit into|ভর্তি করা|She was admitted into the hospital.
+affection for|স্নেহ|She has affection for her pupils.
+afraid of|ভীত|I am afraid of snakes.
+agree with|(ব্যক্তির সাথে) একমত হওয়া|I agree with you.
+agree to|(প্রস্তাবে) রাজি হওয়া|He agreed to my proposal.
+agree on|(বিষয়ে) একমত হওয়া|They agreed on the price.
+aim at|লক্ষ্য করা|He aimed at the bird.
+alarmed at|আতঙ্কিত|We were alarmed at the news.
+alive to|সচেতন|He is alive to the danger.
+allergic to|অ্যালার্জি আছে|She is allergic to dust.
+alternative to|বিকল্প|There is no alternative to hard work.
+amazed at|বিস্মিত|I was amazed at his skill.
+ambition for|উচ্চাকাঙ্ক্ষা|He has an ambition for fame.
+amused at|আমোদিত|We were amused at the joke.
+angry with|(ব্যক্তির উপর) রাগান্বিত|He is angry with me.
+angry at|(কোনো কিছুতে) রাগান্বিত|He was angry at my remark.
+annoyed with|(ব্যক্তির উপর) বিরক্ত|She is annoyed with him.
+anxious about|উদ্বিগ্ন|I am anxious about the result.
+anxious for|আগ্রহী, ব্যাকুল|She is anxious for your safety.
+apologize to|কারও কাছে ক্ষমা চাওয়া|Apologize to your teacher.
+apologize for|কোনো কাজের জন্য ক্ষমা চাওয়া|I apologize for the delay.
+appeal to|আবেদন করা|They appealed to the judge.
+applicable to|প্রযোজ্য|This rule is applicable to all.
+apply for|আবেদন করা (কোনো কিছুর জন্য)|She applied for the job.
+apply to|আবেদন করা (কারও কাছে), প্রযোজ্য হওয়া|Apply to the principal.
+appoint to|পদে নিযুক্ত করা|He was appointed to the post.
+approve of|অনুমোদন করা|Father did not approve of the plan.
+argue with|(ব্যক্তির সাথে) তর্ক করা|Do not argue with him.
+argue about|কোনো বিষয়ে তর্ক করা|They argued about money.
+arrive at|(ছোট স্থানে) পৌঁছানো|We arrived at the station.
+arrive in|(বড় স্থানে) পৌঁছানো|He arrived in Dhaka.
+ashamed of|লজ্জিত|He is ashamed of his conduct.
+ask for|চাওয়া|She asked for help.
+assure of|আশ্বস্ত করা|I assured him of my support.
+astonished at|বিস্মিত|We were astonished at the sight.
+attach to|সংযুক্ত করা|Attach the file to the email.
+attend to|মনোযোগ দেওয়া|Attend to your lessons.
+attend on|সেবা করা|The nurse attends on the patient.
+attribute to|কারণ হিসেবে আরোপ করা|He attributed success to luck.
+averse to|বিমুখ|She is not averse to the idea.
+aware of|সচেতন, অবগত|I am aware of the problem.
+bad at|কাঁচা, দুর্বল|I am bad at drawing.
+based on|ভিত্তি করে|The film is based on a novel.
+beg for|ভিক্ষা চাওয়া|The man begged for food.
+beg of|কারও কাছে মিনতি করা|I beg of you to stay.
+begin with|দিয়ে শুরু করা|Begin with the first question.
+believe in|বিশ্বাস করা|I believe in honesty.
+belong to|অধিকারভুক্ত হওয়া|This pen belongs to me.
+beneficial to|উপকারী|Exercise is beneficial to health.
+benefit from|উপকৃত হওয়া|You will benefit from the course.
+bent on|দৃঢ়সংকল্প|He is bent on going abroad.
+bestow on|দান করা, প্রদান করা|They bestowed an award on him.
+beware of|সাবধান থাকা|Beware of pickpockets.
+blame for|দোষ দেওয়া|Do not blame me for it.
+blind of|(এক চোখে) অন্ধ|He is blind of one eye.
+blind to|(দোষ) না দেখা|He is blind to his own faults.
+boast of|বড়াই করা|He boasts of his wealth.
+born of|(বংশে) জন্ম|He was born of poor parents.
+born in|(স্থানে/সময়ে) জন্ম|She was born in Khulna.
+borrow from|ধার নেওয়া|I borrowed a book from him.
+bound for|গন্তব্য অভিমুখে|The ship is bound for London.
+bound to|বাধ্য, নিশ্চিত|He is bound to succeed.
+brood over|গভীরভাবে চিন্তা করা|Do not brood over the past.
+burst into|হঠাৎ শুরু করা|She burst into tears.
+busy with|ব্যস্ত|He is busy with his work.
+call for|দাবি রাখা|The situation calls for action.
+call on|দেখা করতে যাওয়া|I will call on you tomorrow.
+capable of|সক্ষম|He is capable of doing this.
+care for|যত্ন করা, পরোয়া করা|She cares for her parents.
+careful of|সতর্ক|Be careful of your health.
+cause of|কারণ|What is the cause of the fire?
+certain of|নিশ্চিত|I am certain of his honesty.
+charge with|অভিযোগ আনা|He was charged with murder.
+clever at|চতুর, পটু|She is clever at sums.
+close to|নিকটবর্তী, ঘনিষ্ঠ|My house is close to the market.
+collide with|ধাক্কা লাগা|The bus collided with a truck.
+comment on|মন্তব্য করা|He refused to comment on it.
+commit to|অঙ্গীকারবদ্ধ হওয়া|We are committed to quality.
+compare with|(সমজাতীয়ের) তুলনা করা|Compare your answer with mine.
+compare to|উপমা দেওয়া|Poets compare life to a river.
+compensate for|ক্ষতিপূরণ দেওয়া|Nothing can compensate for the loss.
+compete with|প্রতিযোগিতা করা|He competed with the best.
+complain to|কারও কাছে অভিযোগ করা|Complain to the manager.
+complain of|কোনো বিষয়ে অভিযোগ করা|He complained of headache.
+comply with|মেনে চলা|Comply with the instructions.
+composed of|গঠিত|Water is composed of hydrogen and oxygen.
+conceal from|গোপন করা|Conceal nothing from your doctor.
+concentrate on|মনোনিবেশ করা|Concentrate on your studies.
+concerned about|উদ্বিগ্ন|We are concerned about pollution.
+concerned with|সম্পর্কিত|This book is concerned with history.
+condemn to|দণ্ডিত করা|He was condemned to death.
+confess to|স্বীকার করা|He confessed to the crime.
+confide in|বিশ্বাস করে গোপন কথা বলা|You can confide in me.
+confident of|আত্মবিশ্বাসী|I am confident of success.
+confine to|সীমাবদ্ধ রাখা|He is confined to bed.
+conform to|সামঞ্জস্যপূর্ণ হওয়া|It conforms to the standard.
+congratulate on|অভিনন্দন জানানো|I congratulate you on your success.
+conscious of|সচেতন|He is conscious of his duty.
+consist of|দ্বারা গঠিত|The team consists of eleven players.
+consist in|নিহিত থাকা|Happiness consists in contentment.
+contemporary with|সমসাময়িক|He was contemporary with Nazrul.
+content with|সন্তুষ্ট|Be content with what you have.
+contrary to|বিপরীত|The result was contrary to our hopes.
+contribute to|অবদান রাখা|Everyone contributed to the fund.
+control over|নিয়ন্ত্রণ|He has no control over his temper.
+convert into|রূপান্তরিত করা|Water converts into steam.
+convert to|ধর্মান্তরিত/রূপান্তরিত হওয়া|The room was converted to an office.
+convict of|দোষী সাব্যস্ত করা|He was convicted of fraud.
+convince of|বিশ্বাস করানো|I am convinced of his innocence.
+cope with|সামলানো|She cannot cope with stress.
+correspond with|পত্রালাপ করা|I correspond with him regularly.
+correspond to|অনুরূপ হওয়া|The fin corresponds to the arm.
+count on|ভরসা করা|You can count on me.
+crave for|প্রবল আকাঙ্ক্ষা করা|He craves for fame.
+crowded with|জনাকীর্ণ|The hall was crowded with people.
+cure of|আরোগ্য করা|He was cured of fever.
+deaf of|(কানে) বধির|He is deaf of one ear.
+deaf to|কর্ণপাত না করা|He was deaf to my request.
+deal in|ব্যবসা করা|He deals in rice.
+deal with|আচরণ করা, বিষয় নিয়ে কাজ করা|Deal with him politely.
+decide on|সিদ্ধান্ত নেওয়া|We decided on a date.
+dedicate to|উৎসর্গ করা|The book is dedicated to his mother.
+deficient in|অভাবগ্রস্ত|The soil is deficient in nitrogen.
+delight in|আনন্দ পাওয়া|She delights in music.
+deliver from|উদ্ধার করা|God delivered us from danger.
+demand for|চাহিদা|There is a great demand for jute.
+depend on|নির্ভর করা|Success depends on effort.
+deprive of|বঞ্চিত করা|They were deprived of their rights.
+derive from|উৎপন্ন হওয়া|The word is derived from Latin.
+descend from|বংশোদ্ভূত হওয়া|He is descended from a noble family.
+deserving of|যোগ্য|He is deserving of praise.
+desire for|আকাঙ্ক্ষা|He has no desire for wealth.
+despair of|আশা ছেড়ে দেওয়া|Never despair of success.
+destined for|নির্ধারিত|He was destined for greatness.
+detrimental to|ক্ষতিকর|Smoking is detrimental to health.
+devoid of|বর্জিত|He is devoid of common sense.
+devote to|আত্মনিয়োগ করা|She devoted herself to study.
+die of|(রোগে) মারা যাওয়া|He died of cholera.
+die from|(আঘাত/কারণে) মারা যাওয়া|He died from overwork.
+die for|কোনো কিছুর জন্য প্রাণ দেওয়া|They died for the country.
+die by|(বিষ/অস্ত্রে) মারা যাওয়া|He died by poison.
+differ from|(বস্তু/গুণে) ভিন্ন হওয়া|My pen differs from yours.
+differ with|(মতে) ভিন্নমত হওয়া|I differ with you on this point.
+different from|আলাদা|This is different from that.
+diffident of|আত্মবিশ্বাসহীন|He is diffident of success.
+disappointed with|(ব্যক্তি/বস্তুতে) হতাশ|I am disappointed with the result.
+disgusted with|বিরক্ত, বীতশ্রদ্ধ|She is disgusted with the noise.
+dispense with|বাদ দিয়ে চলা|We cannot dispense with computers.
+dispose of|নিষ্পত্তি করা, ফেলে দেওয়া|Dispose of the waste properly.
+distinguish between|পার্থক্য করা|Distinguish between right and wrong.
+distinguish from|আলাদা করে চেনা|Reason distinguishes man from animals.
+distract from|মনোযোগ সরানো|Noise distracts me from work.
+divide into|ভাগ করা (অংশে)|Divide the cake into four parts.
+divide among|অনেকের মধ্যে ভাগ করা|Divide the sweets among the boys.
+doubtful of|সন্দিহান|I am doubtful of his success.
+dream of|স্বপ্ন দেখা|She dreams of being a pilot.
+due to|কারণে|The match was cancelled due to rain.
+dull at|কাঁচা|He is dull at mathematics.
+eager for|ব্যগ্র|He is eager for knowledge.
+eligible for|যোগ্য|You are eligible for the post.
+endowed with|ভূষিত, গুণান্বিত|She is endowed with talent.
+engaged in|(কাজে) নিযুক্ত|He is engaged in farming.
+engaged to|বাগদত্ত|She is engaged to a banker.
+enter into|(চুক্তি/আলোচনায়) প্রবেশ করা|They entered into an agreement.
+entitled to|অধিকারী|You are entitled to a refund.
+entrust with|(ব্যক্তিকে কিছুর) দায়িত্ব দেওয়া|I entrusted him with the money.
+entrust to|(কিছু কারও কাছে) সমর্পণ করা|I entrusted the money to him.
+envious of|ঈর্ষান্বিত|He is envious of my success.
+equal to|সমান, সক্ষম|He is equal to the task.
+equip with|সজ্জিত করা|The lab is equipped with computers.
+escape from|পালানো|The thief escaped from jail.
+essential to|অপরিহার্য|Water is essential to life.
+exception to|ব্যতিক্রম|There is an exception to every rule.
+excuse for|অজুহাত|There is no excuse for laziness.
+exempt from|অব্যাহতিপ্রাপ্ত|He is exempt from the tax.
+expel from|বহিষ্কার করা|He was expelled from school.
+experienced in|অভিজ্ঞ|She is experienced in teaching.
+expert in|দক্ষ|He is an expert in law.
+expose to|উন্মুক্ত রাখা|Do not expose it to heat.
+fail in|অকৃতকার্য হওয়া|He failed in English.
+faithful to|বিশ্বস্ত|A dog is faithful to its master.
+familiar with|(বিষয়ের সাথে) পরিচিত|I am familiar with the rules.
+familiar to|(কারও কাছে) পরিচিত|His face is familiar to me.
+famous for|বিখ্যাত|Cumilla is famous for rosh malai.
+fatal to|মারাত্মক|The blow proved fatal to him.
+favourable to|অনুকূল|The weather is favourable to crops.
+fed up with|অতিষ্ঠ|I am fed up with this noise.
+feel for|সহানুভূতি বোধ করা|I feel for the poor.
+fill with|পূর্ণ করা|Fill the jar with water.
+focus on|মনোযোগ দেওয়া|Focus on the main point.
+fond of|অনুরাগী|He is fond of sweets.
+free from|মুক্ত|He is free from anxiety.
+free of|বিনামূল্যে, মুক্ত|The ticket is free of charge.
+full of|পরিপূর্ণ|The glass is full of milk.
+furnish with|সরবরাহ করা|Furnish me with the details.
+gaze at|অপলক তাকানো|She gazed at the moon.
+genius for|প্রতিভা|He has a genius for music.
+glad of|আনন্দিত|I am glad of your success.
+glance at|এক নজর দেখা|He glanced at the watch.
+good at|পারদর্শী|She is good at math.
+good for|উপকারী|Milk is good for health.
+grateful to|(ব্যক্তির কাছে) কৃতজ্ঞ|I am grateful to you.
+grateful for|(উপকারের জন্য) কৃতজ্ঞ|I am grateful for your help.
+greed for|লোভ|His greed for money ruined him.
+grieve at|শোক করা|She grieved at his death.
+grow into|বেড়ে পরিণত হওয়া|The boy grew into a man.
+guard against|সতর্ক থাকা|Guard against bad company.
+guilty of|দোষী|He is guilty of theft.
+hanker after|লালায়িত হওয়া|Do not hanker after fame.
+harmful to|ক্ষতিকর|Junk food is harmful to children.
+hear of|(কারও/কিছুর) কথা শোনা|I have never heard of him.
+heir to|উত্তরাধিকারী|He is the heir to the property.
+hinder from|বাধা দেওয়া|Illness hindered him from going.
+hope for|আশা করা|We hope for the best.
+hostile to|শত্রুভাবাপন্ন|They are hostile to change.
+identical with|অভিন্ন|His view is identical with mine.
+ignorant of|অজ্ঞ|He is ignorant of the law.
+immune to|রোগ/প্রভাবমুক্ত|She is immune to criticism.
+immune from|অব্যাহতিপ্রাপ্ত|He is immune from prosecution.
+impose on|চাপিয়ে দেওয়া|A tax was imposed on tobacco.
+impressed by|মুগ্ধ|I was impressed by his speech.
+inclined to|প্রবণ|He is inclined to believe it.
+indebted to|ঋণী|I am indebted to you.
+independent of|স্বাধীন, নির্ভরশীল নয়|She is independent of her parents.
+indifferent to|উদাসীন|He is indifferent to money.
+indispensable to|অপরিহার্য|Air is indispensable to life.
+indulge in|প্রশ্রয় দেওয়া, মেতে থাকা|Do not indulge in gossip.
+infected with|সংক্রমিত|He is infected with a virus.
+inferior to|নিকৃষ্ট|This is inferior to that.
+inform of|অবহিত করা|Inform me of your decision.
+inquire about|খোঁজ নেওয়া|He inquired about my health.
+inquire into|তদন্ত করা|The police inquired into the matter.
+insist on|জিদ করা|He insisted on going.
+inspired by|অনুপ্রাণিত|I was inspired by her story.
+intent on|একাগ্র|He is intent on his work.
+interested in|আগ্রহী|She is interested in science.
+interfere with|(কাজে) বাধা দেওয়া|Do not interfere with my work.
+interfere in|(বিষয়ে) হস্তক্ষেপ করা|Do not interfere in my affairs.
+introduce to|পরিচয় করিয়ে দেওয়া|Let me introduce you to him.
+invest in|বিনিয়োগ করা|He invested in shares.
+involved in|জড়িত|He was involved in the plot.
+irrelevant to|অপ্রাসঙ্গিক|Your remark is irrelevant to the topic.
+jealous of|ঈর্ষাপরায়ণ|She is jealous of her rival.
+join in|যোগ দেওয়া|Join in the game.
+jump at|সাগ্রহে গ্রহণ করা|He jumped at the offer.
+junior to|কনিষ্ঠ|He is junior to me.
+keen on|অত্যন্ত আগ্রহী|She is keen on cricket.
+key to|চাবিকাঠি|Industry is the key to success.
+kind to|সদয়|Be kind to animals.
+knock at|(দরজায়) কড়া নাড়া|Someone knocked at the door.
+known to|(কারও) পরিচিত|He is known to me.
+known for|(কিছুর) জন্য পরিচিত|She is known for her honesty.
+lack of|অভাব|Lack of sleep causes illness.
+lacking in|ঘাটতি থাকা|He is lacking in courage.
+lame of|(পায়ে) খোঁড়া|He is lame of one leg.
+laugh at|উপহাস করা|Do not laugh at the poor.
+lead to|কোনো ফলের দিকে নেওয়া|Carelessness leads to accidents.
+liable to|দায়ী, প্রবণ|You are liable to a fine.
+limit to|সীমা|There is a limit to patience.
+listen to|শোনা|Listen to your parents.
+live on|খেয়ে বেঁচে থাকা|We live on rice.
+live by|উপায়ে জীবিকা নির্বাহ করা|He lives by honest means.
+long for|আকুল হওয়া|I long for home.
+look after|দেখাশোনা করা|She looks after her brother.
+look at|তাকানো|Look at the board.
+look for|খোঁজা|I am looking for my keys.
+look into|তদন্ত করা|I will look into it.
+look down upon|অবজ্ঞা করা|Do not look down upon anyone.
+loyal to|অনুগত|He is loyal to his country.
+made of|দ্বারা তৈরি (উপাদান অপরিবর্তিত)|The chair is made of wood.
+made from|থেকে তৈরি (উপাদান পরিবর্তিত)|Paper is made from bamboo.
+married to|বিবাহিত|She is married to a doctor.
+mindful of|মনোযোগী|Be mindful of your words.
+mistake for|ভুল করে অন্য কিছু ভাবা|I mistook him for his brother.
+mix with|মেশা, মেশানো|Oil does not mix with water.
+necessary for|প্রয়োজনীয়|Sleep is necessary for health.
+need for|প্রয়োজন|There is a need for reform.
+neglectful of|অবহেলাকারী|He is neglectful of his duties.
+object to|আপত্তি করা|I object to your proposal.
+obliged to|বাধ্য, কৃতজ্ঞ|I am obliged to you.
+obsessed with|আচ্ছন্ন|He is obsessed with his phone.
+occupied with|ব্যস্ত|She is occupied with housework.
+occur to|মনে উদয় হওয়া|The idea occurred to me.
+offended with|(ব্যক্তির উপর) ক্ষুব্ধ|He is offended with me.
+offended at|(আচরণে) ক্ষুব্ধ|He was offended at my words.
+open to|উন্মুক্ত|He is open to suggestions.
+opposed to|বিরোধী|I am opposed to violence.
+originate in|(স্থান/বিষয়ে) উৎপত্তি হওয়া|The quarrel originated in a trifle.
+originate from|থেকে উদ্ভূত হওয়া|The custom originated from Persia.
+overcome with|অভিভূত|She was overcome with grief.
+owe to|ঋণী থাকা|I owe my success to my mother.
+parallel to|সমান্তরাল|The road is parallel to the river.
+part with|হাতছাড়া করা|I cannot part with this book.
+partial to|পক্ষপাতদুষ্ট|A judge should not be partial to anyone.
+participate in|অংশগ্রহণ করা|He participated in the debate.
+pass away|মারা যাওয়া|His grandfather passed away.
+persist in|অটল থাকা|He persisted in his demand.
+pity for|করুণা|I feel pity for him.
+pleased with|সন্তুষ্ট|The teacher is pleased with you.
+point at|আঙুল দিয়ে দেখানো|Do not point at others.
+point out|নির্দেশ করা|He pointed out my mistake.
+popular with|জনপ্রিয়|He is popular with his students.
+pray for|প্রার্থনা করা|Pray for me.
+prefer to|চেয়ে বেশি পছন্দ করা|I prefer tea to coffee.
+prejudice against|বিদ্বেষ, পূর্বধারণা|He has a prejudice against them.
+preside over|সভাপতিত্ব করা|She presided over the meeting.
+prevent from|বিরত রাখা|Rain prevented us from going.
+prior to|পূর্বে|Call me prior to your visit.
+proficient in|সুদক্ষ|He is proficient in English.
+prohibit from|নিষেধ করা|Children are prohibited from entering.
+proud of|গর্বিত|We are proud of our language.
+provide with|সরবরাহ করা (ব্যক্তিকে)|They provided us with food.
+provide for|ভরণপোষণের ব্যবস্থা করা|He provides for his family.
+punish for|শাস্তি দেওয়া|He was punished for lying.
+qualified for|যোগ্য|She is qualified for the job.
+quarrel with|ঝগড়া করা|Do not quarrel with your neighbour.
+quarrel over|কোনো বিষয়ে ঝগড়া করা|They quarrelled over land.
+quick at|দ্রুত, পটু|He is quick at figures.
+reconcile to|মেনে নেওয়া|He is reconciled to his fate.
+reconcile with|মিটমাট করা|She reconciled with her friend.
+recover from|আরোগ্য লাভ করা|He recovered from illness.
+refer to|উল্লেখ করা|He referred to your letter.
+refrain from|বিরত থাকা|Refrain from using bad words.
+regard for|শ্রদ্ধা|I have great regard for him.
+related to|সম্পর্কিত|He is related to me.
+relevant to|প্রাসঙ্গিক|Your point is relevant to the issue.
+rely on|আস্থা রাখা|I rely on your word.
+relieve of|ভারমুক্ত করা|He was relieved of his duty.
+remind of|স্মরণ করিয়ে দেওয়া|You remind me of my school days.
+remove from|অপসারণ করা|He was removed from office.
+repent of|অনুতপ্ত হওয়া|He repented of his sin.
+reply to|উত্তর দেওয়া|Reply to the letter.
+require of|কারও কাছে দাবি করা|What do you require of me?
+resign from|পদত্যাগ করা|He resigned from the post.
+resolve on|সংকল্প করা|He resolved on a new course.
+respect for|শ্রদ্ধা|We have respect for our elders.
+respond to|সাড়া দেওয়া|Please respond to my email.
+responsible for|দায়ী|Who is responsible for this?
+responsible to|(কারও কাছে) জবাবদিহি করতে বাধ্য|Ministers are responsible to parliament.
+result in|ফলে পরিণত হওয়া|The mistake resulted in a loss.
+result from|থেকে উদ্ভূত হওয়া|Illness results from bad food.
+rich in|সমৃদ্ধ|Fruits are rich in vitamins.
+rid of|মুক্ত করা|Get rid of bad habits.
+run after|পিছনে ছোটা|Do not run after money.
+run into|হঠাৎ দেখা হওয়া, সম্মুখীন হওয়া|I ran into an old friend.
+satisfied with|সন্তুষ্ট|I am satisfied with your work.
+search for|অনুসন্ধান করা|They searched for the child.
+send for|ডেকে পাঠানো|Send for a doctor.
+senior to|জ্যেষ্ঠ|She is senior to me.
+sensitive to|সংবেদনশীল|The skin is sensitive to light.
+shocked at|মর্মাহত|We were shocked at the news.
+short of|অভাবে আছে|I am short of money.
+sick of|বিরক্ত, ক্লান্ত|I am sick of waiting.
+similar to|সদৃশ|Your bag is similar to mine.
+slow at|ধীরগতি, কাঁচা|He is slow at counting.
+smile at|দেখে মুচকি হাসা|She smiled at me.
+smile on|অনুগ্রহ করা|Fortune smiled on him.
+sorry for|দুঃখিত|I am sorry for being late.
+specialize in|বিশেষজ্ঞ হওয়া|He specializes in heart disease.
+stare at|একদৃষ্টে তাকানো|Do not stare at strangers.
+stick to|লেগে থাকা|Stick to your decision.
+subject to|সাপেক্ষ, অধীন|The offer is subject to approval.
+submit to|বশ্যতা স্বীকার করা, জমা দেওয়া|Submit the form to the office.
+subscribe to|চাঁদা দেওয়া, গ্রাহক হওয়া|I subscribe to two newspapers.
+succeed in|সফল হওয়া|He succeeded in his attempt.
+succeed to|উত্তরাধিকারী হওয়া|He succeeded to the throne.
+succumb to|হার মানা, মারা যাওয়া|He succumbed to his injuries.
+suffer from|ভোগা|She is suffering from fever.
+sufficient for|যথেষ্ট|This is sufficient for us.
+suitable for|উপযোগী|This dress is suitable for summer.
+superior to|শ্রেষ্ঠ|Honesty is superior to wealth.
+sure of|নিশ্চিত|I am sure of winning.
+surprised at|বিস্মিত|I was surprised at his reply.
+suspect of|সন্দেহ করা|He is suspected of bribery.
+sympathize with|সহানুভূতি জানানো|I sympathize with you.
+sympathy for|সহানুভূতি|He has sympathy for the helpless.
+take after|(চেহারা/স্বভাবে) মতো হওয়া|The girl takes after her mother.
+talk about|আলোচনা করা|We talked about the exam.
+taste for|রুচি|He has a taste for poetry.
+tell upon|ক্ষতিকর প্রভাব ফেলা|Overwork told upon his health.
+thank for|ধন্যবাদ দেওয়া|Thank you for your help.
+think of|চিন্তা করা|What do you think of the idea?
+tired of|বিরক্ত, ক্লান্ত|I am tired of this work.
+tired with|(পরিশ্রমে) ক্লান্ত|He is tired with walking.
+tremble with|কাঁপা|She trembled with fear.
+true to|অনুগত, সত্যনিষ্ঠ|Be true to your word.
+trust in|আস্থা রাখা|Trust in God.
+typical of|বৈশিষ্ট্যপূর্ণ|It is typical of him to be late.
+used to|অভ্যস্ত|I am used to early rising.
+useful to|(কারও) উপকারী|The book is useful to students.
+vain of|অহংকারী|She is vain of her beauty.
+vexed with|(ব্যক্তির উপর) বিরক্ত|He is vexed with me.
+victim of|শিকার|He was a victim of fraud.
+victory over|বিজয়|They won a victory over the enemy.
+wait for|অপেক্ষা করা|Wait for me.
+wait on|পরিচর্যা করা|A servant waits on him.
+want of|অভাব|He failed for want of money.
+warn of|সতর্ক করা|They warned us of the storm.
+weak in|দুর্বল|I am weak in grammar.
+wish for|কামনা করা|What more can you wish for?
+wonder at|বিস্ময় বোধ করা|I wonder at his courage.
+work at|মনোযোগ দিয়ে কাজ করা|He is working at a new project.
+worry about|দুশ্চিন্তা করা|Do not worry about me.
+worthy of|যোগ্য|He is worthy of respect.
+yearn for|ব্যাকুল হওয়া|She yearns for peace.
+yield to|নতি স্বীকার করা|Never yield to temptation.
+zeal for|উৎসাহ|He has zeal for social work.

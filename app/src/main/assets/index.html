@@ -1,0 +1,36 @@
+<!doctype html><html lang=bn class=booting><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1">
+<link rel=stylesheet href=app.css>
+<div id=splash role=img aria-label="শব্দঘর">
+<div class=sp-panel><i class=sp-glow></i><div class=waves><svg viewBox="0 0 1440 14" preserveAspectRatio="none"><path d="M0 0H1440V6C1350 14 1290 14 1200 7S1050 0 960 6 810 14 720 6 570 0 480 7 330 14 240 7 90 0 0 6Z"/></svg><svg viewBox="0 0 1440 14" preserveAspectRatio="none"><path d="M0 0H1440V9C1360 3 1280 3 1200 9S1040 14 960 9 800 3 720 9 560 14 480 9 320 3 240 9 80 14 0 9Z"/></svg></div></div>
+<i class=sp-drop></i>
+<i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i><i class=sp-bit></i>
+<div class=sp-lift>
+<i class=sp-ring></i><i class=sp-ring></i><i class=sp-ring></i>
+<svg class=sp-mark viewBox="29 31.25 50 50">
+<path fill="#000A3C" fill-opacity=".2" transform="translate(0 1.8)" d="M35,32.5 H73 C76.3,32.5 79,35.2 79,38.5 V64 C79,67.3 76.3,70 73,70 H48 L37.4,79.2 C36.2,80.2 34.6,79.4 34.6,77.9 V70 C31.6,69.8 29,67.2 29,64 V38.5 C29,35.2 31.7,32.5 35,32.5 Z"/>
+<path fill="#FFC531" d="M35,32.5 H73 C76.3,32.5 79,35.2 79,38.5 V64 C79,67.3 76.3,70 73,70 H48 L37.4,79.2 C36.2,80.2 34.6,79.4 34.6,77.9 V70 C31.6,69.8 29,67.2 29,64 V38.5 C29,35.2 31.7,32.5 35,32.5 Z"/>
+<g fill="#151F5C" stroke="#151F5C" stroke-linejoin="round"><path class=sp-ka stroke-width="2.1" d="M66.36 52.81Q66.36 56.1 64.56 57.89Q62.77 59.69 60 59.69Q59.51 59.69 59.29 59.65V56.96H59.74Q63.51 56.96 63.51 52.81Q63.51 50.12 61.46 48.49Q59.4 46.86 56.22 46.86V63.2H53.38L41.68 54.27V51.01Q47.93 45.29 53.38 44.32V41.7H39.33V39.2H68.67V41.7H56.22V44.28Q60.6 44.32 63.48 46.7Q66.36 49.07 66.36 52.81ZM53.38 59.87V47.01Q49.16 48.06 44.15 52.66Z"/><path class=sp-en stroke-width="1.5" d="M50.38 53.01 49.94 54.31H58.09L57.65 52.97L54.07 41.92Q53.66 43.39 50.38 53.01ZM47.11 62.7H44.14L52.16 39.7H55.98L63.86 62.7H60.89L58.88 56.66H49.15Z"/></g>
+</svg>
+</div>
+<div class=sp-mask><b class=sp-word>শব্দঘর</b></div>
+<div class=sp-tag>ইংরেজি–বাংলা অভিধান</div>
+</div>
+<header>
+<div class=bar><button id=b class=press aria-label="মেনু">☰</button><b>শব্দঘর</b><button id=t class=press aria-label="ডার্ক থিম">🌙</button></div>
+<input id=q placeholder="English বা বাংলা লিখুন" autocomplete=off>
+<div class=waves>
+<svg viewBox="0 0 1440 14" preserveAspectRatio="none"><path d="M0 0H1440V6C1350 14 1290 14 1200 7S1050 0 960 6 810 14 720 6 570 0 480 7 330 14 240 7 90 0 0 6Z"/></svg>
+<svg viewBox="0 0 1440 14" preserveAspectRatio="none"><path d="M0 0H1440V9C1360 3 1280 3 1200 9S1040 14 960 9 800 3 720 9 560 14 480 9 320 3 240 9 80 14 0 9Z"/></svg>
+</div>
+</header>
+<main id=M></main>
+<nav id=N><div class=shade></div><div class=sheet>
+<h2>শব্দঘর</h2>
+<a class=press href="#">হোম</a><a class=press href="#idioms">Idioms</a><a class=press href="#preps">Prepositions</a><a class=press href="#gre">GRE Words</a><a class=press href="#saved">সংরক্ষিত শব্দ</a><a class=press href="#recent">সাম্প্রতিক</a><a class=press href="#about">তথ্যসূত্র</a>
+<h3>থিম</h3>
+<div class="tabs three" id=theme><i></i><button data-th=system>ফোনের মতো</button><button data-th=light>লাইট</button><button data-th=dark>ডার্ক</button></div>
+<h3>অ্যানিমেশন</h3>
+<div class=tabs id=anim><i></i><button data-an=on>চালু</button><button data-an=off>বন্ধ</button></div>
+</div></nav>
+<canvas id=fx></canvas>
+<script src=lists.js></script><script src=water.js></script><script src=app.js></script><script src=splash.js></script>
